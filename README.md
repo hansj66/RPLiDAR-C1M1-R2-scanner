@@ -19,8 +19,8 @@ This projects contains the following hardware components:
 
 ## Laptop connections
 
-The Lidar is connected to the laptop USB (serial?)
-The ESP32 devkit UART port is connected to USB
+* The Lidar is connected to the laptop via USB (via an UART to serial bridge).
+* The ESP32 devkit UART port is connected to the laptop via USB.
 
 # What we want to do
 
