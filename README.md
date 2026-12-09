@@ -3,7 +3,7 @@
 This projects contains the following hardware components:
 
 1. A C1M1-R2 lidar. The manual is available here: [C1M1-R2 manual](https://bucket-download.slamtec.com/d8f3a6cc7e9bfebf07669172d1122043f8a12dc4/SLAMTEC_rplidarkit_usermanual_C1_v1.2_en.pdf)
-2. A BNO055 9 axis IMU. A data sheet is available from here: [https://no.mouser.com/datasheet/3/1046/1/bst_bno055_ds000.pdf](https://no.mouser.com/datasheet/3/1046/1/bst_bno055_ds000.pdf). There also exist multiple open source drivers for this
+2. A BNO055 9 axis IMU. A data sheet is available from here: [https://no.mouser.com/datasheet/3/1046/1/bst_bno055_ds000.pdf](https://no.mouser.com/datasheet/3/1046/1/bst_bno055_ds000.pdf). 
 3. A ESP32 S3 Devkit
 
 # Conections
