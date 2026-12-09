@@ -24,6 +24,6 @@ The ESP32 devkit UART port is connected to USB
 
 # What we want to do
 
-The lidar is a 2.5D lidar. It gives one height at a given angle. We want to combine this with the IMU orientation to be able to map out a room. This should be implemented in Go using the [ebiten](https://ebitengine.org/) engine. I suggest we use Borud's [point cloud engine](https://github.com/borud/pointcloud) to do the visualisation.
+The lidar is a 2.5D lidar. It gives one height at a given angle. We want to combine this with the IMU orientation to be able to map out a room. This is in Go using the [ebiten](https://ebitengine.org/) engine and in C++ on the ESP32 S3 side.
 
-I want the room to be painted in realtime. I want to be able to switch between two views in realtime by pressing the space key on the keyboard. The views I want are an isometric 3d view and a top down view.
+The room is "painted" in realtime. Pressing the space key on the keyboard switches from top down view to isometric 3d view. The view can be rotated in 3D by click and drag using a mouse.
