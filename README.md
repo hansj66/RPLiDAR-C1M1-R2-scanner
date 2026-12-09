@@ -24,6 +24,10 @@ The ESP32 devkit UART port is connected to USB
 
 # What we want to do
 
-The lidar is a 2.5D lidar. It gives one height at a given angle. We want to combine this with the IMU orientation to be able to map out a room. This is in Go using the [ebiten](https://ebitengine.org/) engine and in C++ on the ESP32 S3 side.
+The lidar is a 2.5D lidar. It gives one height at a given angle. We want to combine this with the IMU orientation to be able to map out a room. This is implemented in Go using the [ebiten](https://ebitengine.org/) engine and in C++ on the ESP32 S3 side.
+
+The code implements SLAM, so the lidar / IMU assembly can be moved around in the room while it is oriented in arbitrary angles and moved around in arbitrary paths.
 
 The room is "painted" in realtime. Pressing the space key on the keyboard switches from top down view to isometric 3d view. The view can be rotated in 3D by click and drag using a mouse.
+
+![lidar assembly](./hardware/assembly.jpg)
