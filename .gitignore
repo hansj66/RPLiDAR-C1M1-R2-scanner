@@ -1,0 +1,10 @@
+# Go build output
+/bin/
+
+# PlatformIO build output
+/firmware/.pio/
+
+# Screenshots saved with F12
+/screenshots/
+
+.DS_Store
